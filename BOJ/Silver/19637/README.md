@@ -13,7 +13,6 @@
 | **Problem Link** | [![Baekjoon](https://img.shields.io/badge/Baekjoon-Online%20Judge-0077C1?style=flat)](https://acmicpc.net/problem/19637) |
 | **Solved Independently?** | ✅ |
 
----
 
 ## 💡 Approach
 

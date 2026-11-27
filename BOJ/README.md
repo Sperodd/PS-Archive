@@ -13,7 +13,6 @@
 | **Problem Link** | [![Baekjoon](https://img.shields.io/badge/Baekjoon-Online%20Judge-0077C1?style=flat)](https://acmicpc.net/problem/1000) |
 | **Solved Independently?** |  |
 
----
 
 ## 💡 Approach
 
@@ -35,7 +34,6 @@
 - **Time Complexity:** O(V + E)
 - **Space Complexity:** O(V + E)
 
----
 
 ## 🔍 Retrospective
 
@@ -49,7 +47,6 @@
 
 
 
----
 
 ## 🏷 Tags
 

@@ -13,7 +13,6 @@
 | **Problem Link** | [![Baekjoon](https://img.shields.io/badge/Baekjoon-Online%20Judge-0077C1?style=flat)](https://acmicpc.net/problem/17626) |
 | **Solved Independently?** | ✅ |
 
----
 
 ## 💡 Approach
 
@@ -40,7 +39,6 @@ dp[n]에 n을 만들 수 있는 최소 개수를 기록한다. 자연수 n보다
 - **Time Complexity:** $O(N \sqrt{N})$
 - **Space Complexity:** $O(N)$
 
----
 
 ## 🔍 Retrospective
 
