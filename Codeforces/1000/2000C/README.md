@@ -1,5 +1,5 @@
 
-# [Codeforces] 탬플릿
+# [Codeforces] 2000C - Numeric String Template
 
 ## 📌 Problem
 

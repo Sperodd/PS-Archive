@@ -1,5 +1,5 @@
 
-# [Codeforces] 탬플릿
+# [Codeforces] 492B - Vanya and Lanterns
 
 ## 📌 Problem
 
